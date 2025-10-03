@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+
+    <!-- Publishing options -->
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Package references (replace with proper NuGet versions) -->
+    <PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="6.0.7" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="6.0.1" />
+  <PackageReference Include="System.Text.Json" Version="8.0.5" />
+
+
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Your resources -->
+    <None Include="Resources\uwp4795021.jpeg" CopyToOutputDirectory="Always" />
+    <None Include="Resources\wp9983505-dark-doodle-wallpapers.jpg" CopyToOutputDirectory="Always" />
+  </ItemGroup>
+
+</Project>
